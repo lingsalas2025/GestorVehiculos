@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GestorAutomoviles", "GestorAutomoviles\GestorAutomoviles.csproj", "{7F900E03-5903-4ED6-BF96-5A3A7A33A2BE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GestorAutomovilesBLL", "GestorAutomovilesBLL\GestorAutomovilesBLL.csproj", "{D42B3693-409D-4CB8-8379-39B00F7465F7}"
+	ProjectSection(ProjectDependencies) = postProject
+		{B58E1319-46E8-4783-9C5E-622C30A9BE65} = {B58E1319-46E8-4783-9C5E-622C30A9BE65}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GestorAutomovilesDAL", "GestorAutomovilesDAL\GestorAutomovilesDAL.csproj", "{B58E1319-46E8-4783-9C5E-622C30A9BE65}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7F900E03-5903-4ED6-BF96-5A3A7A33A2BE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7F900E03-5903-4ED6-BF96-5A3A7A33A2BE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7F900E03-5903-4ED6-BF96-5A3A7A33A2BE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7F900E03-5903-4ED6-BF96-5A3A7A33A2BE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D42B3693-409D-4CB8-8379-39B00F7465F7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D42B3693-409D-4CB8-8379-39B00F7465F7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D42B3693-409D-4CB8-8379-39B00F7465F7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D42B3693-409D-4CB8-8379-39B00F7465F7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B58E1319-46E8-4783-9C5E-622C30A9BE65}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B58E1319-46E8-4783-9C5E-622C30A9BE65}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B58E1319-46E8-4783-9C5E-622C30A9BE65}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B58E1319-46E8-4783-9C5E-622C30A9BE65}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5D2E875F-5F55-46FF-B331-6DDB84928615}
+	EndGlobalSection
+EndGlobal
